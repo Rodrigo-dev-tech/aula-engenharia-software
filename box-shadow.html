@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box-shadow</title>
+    <style>
+        img {
+            width: 400px;
+            height: 250px;
+            margin: 20px auto;
+            object-fit: cover;
+            box-shadow: 30px 30px 20px +2px red;
+            
+            filter: drop-shadow(30px 30px 20px 2px red);
+        }
+
+        div {
+        width: 200px;
+        height: 200px;
+        border: 10px solid #8f382e;
+        background: #fa8072;
+        margin: 20px auto;
+
+        box-shadow: inset 30px 30px 20px +12px red, 20px 20px 30px black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Propriedade <code>box-shadow</code></h1>
+
+    <img src="Cores/assets/img/logo-dio.png" alt="">
+
+    <div></div>
+</body>
+
+</html>

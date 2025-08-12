@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Manufacturing+Consent&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+* {
+    font-family: manufacturing Consent;
+}
+
+.exemplo {
+    background-color: blueviolet;
+    width: 200px;
+    height: 200px;
+    border: 30px solid;
+    margin: 50px auto;
+}
+
+#exemplo-resumido {
+    border-image: url(../img/caminho.jpeg) 169 / 10px / 1  round;
+}
+
+#exemplo-1 {
+    border-image-source: url(../img/transferir.jpeg);
+    border-image-repeat: round;
+    border-image-slice: 169 ;
+    border-image-width: 30px;
+    border-image-outset: 30px 10px 60px 100px ;
+}
+
+#exemplo-2 {
+    border-image-source: linear-gradient(red,blue);
+    border-image-slice: 10;
+    border-image-outset:2;
+    
+    
+}
+

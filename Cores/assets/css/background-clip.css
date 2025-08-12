@@ -1,0 +1,39 @@
+@import url(htpps);
+
+body{
+    background-color: rgb(224, 165, 165);
+}
+
+.exemplo {
+width: 300px;
+height: 300px;
+border: 15px dashed palegreen;
+color: white;
+padding: 30px;
+font-size: 40px;
+font-weight: 900;
+background-color: rgb(43, 32, 141);
+
+background-image: url(../img/caminho.jpeg);
+background-blend-mode: multiply;
+}
+
+#padding-box {
+    background-clip: padding-box;
+}
+
+#border-box {
+    background-clip: border-box;
+}
+
+#content-box {
+    background-clip: content-box;
+}
+
+#text {
+    -webkit-background-clip: text;
+    color: transparent;
+    border: 5px solid black;
+    background-clip: text;
+}
+
